@@ -32,8 +32,6 @@ capabilities like hardware-accelerated 3D rendering and device sensor
 support.
 
 
-# Internships proposals
-
 ## A study of automatic transtyping insertions at compile time for OCaml
 
 ### Supervisor(s)
