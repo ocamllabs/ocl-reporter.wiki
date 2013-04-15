@@ -1,35 +1,3 @@
-# Internships proposals
-
-## A study of automatic transtyping insertions at compile time for OCaml
-
-### Supervisor(s)
-Philippe Wang
-
-### Description
-OCaml's type system guaranties that  it will not be necessary to check
-the types of values at runtime: all is verified at compile time.  This
-project  aims  at  providing  a   more  concise  way  to  write  OCaml
-programmes,  using  automatic insertion  of  transtyping functions  at
-compile time.  The programme would then still be type-checked and more
-concise since the programmer would  have less code to write.  However,
-such transformation might  be harmful in some ways.  Hence, it appears
-important to study the effects of such a feature.
-
-This internship could consist in:
-- study the state of the art
-- study the implicits by G. Henry and P. Chambart
-- implement, experiment and report.
-
-## OCamlClean for the ocamlopt compiler
-
-### Supervisor(s)
-Philippe Wang
-
-### Description
-OCamlClean is a tool developed by Benoît Vaugon. It takes an OCaml bytecode binary and transform it to another bytecode binary which has the same operational semantics and the same format, but in which all unnecessary computations have been hopefully removed. (The result of OCamlClean can be given to OCamlClean, in which case the output is then the same as the input.)
-
-This project is to implement a version of OCamlClean for the ocamlopt compiler.
-
 ## Namespaces for OCaml
 
 ### Supervisor(s)
@@ -62,4 +30,37 @@ community keep our interfaces up-to-date with the latest web API
 advancements and provide universal interfaces for common device
 capabilities like hardware-accelerated 3D rendering and device sensor
 support.
+
+
+# Internships proposals
+
+## A study of automatic transtyping insertions at compile time for OCaml
+
+### Supervisor(s)
+Philippe Wang
+
+### Description
+OCaml's type system guaranties that  it will not be necessary to check
+the types of values at runtime: all is verified at compile time.  This
+project  aims  at  providing  a   more  concise  way  to  write  OCaml
+programmes,  using  automatic insertion  of  transtyping functions  at
+compile time.  The programme would then still be type-checked and more
+concise since the programmer would  have less code to write.  However,
+such transformation might  be harmful in some ways.  Hence, it appears
+important to study the effects of such a feature.
+
+This internship could consist in:
+- study the state of the art
+- study the implicits by G. Henry and P. Chambart
+- implement, experiment and report.
+
+## OCamlClean for the ocamlopt compiler
+
+### Supervisor(s)
+Philippe Wang
+
+### Description
+OCamlClean is a tool developed by Benoît Vaugon. It takes an OCaml bytecode binary and transform it to another bytecode binary which has the same operational semantics and the same format, but in which all unnecessary computations have been hopefully removed. (The result of OCamlClean can be given to OCamlClean, in which case the output is then the same as the input.)
+
+This project is to implement a version of OCamlClean for the ocamlopt compiler.
 
