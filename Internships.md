@@ -64,5 +64,5 @@ Philippe Wang
 ### Description
 OCamlClean is a tool developed by Benoît Vaugon. It takes an OCaml bytecode binary and transform it to another bytecode binary which has the same operational semantics and the same format, but in which all unnecessary computations have been hopefully removed. (The result of OCamlClean can be given to OCamlClean, in which case the output is then the same as the input.)
 
-This project is to implement a version of OCamlClean for the ocamlopt compiler.
+This project is about implementing a version of OCamlClean for the ocamlopt compiler.
 
