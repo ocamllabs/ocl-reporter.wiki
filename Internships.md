@@ -1,3 +1,5 @@
+# Internship proposals
+
 ## Namespaces for OCaml
 
 ### Supervisor(s)
