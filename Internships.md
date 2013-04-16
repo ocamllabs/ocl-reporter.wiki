@@ -1,6 +1,10 @@
 # Internship proposals
 
-This page lists internship proposals.
+This page lists internship proposals for anyone interesting in working with [OCaml Labs](http://www.cl.cam.ac.uk/projects/ocamllabs/).
+
+If you can supervise an intern, please feel free to add your project here.
+
+-----
 
 ## Namespaces for OCaml
 
@@ -9,6 +13,8 @@ Leo White
 
 ### Description
 Implementation of namespaces for OCaml.
+
+-----
 
 ## WebIDL
 ### Supervisor(s)
@@ -35,6 +41,7 @@ advancements and provide universal interfaces for common device
 capabilities like hardware-accelerated 3D rendering and device sensor
 support.
 
+-----
 
 ## A study of automatic transtyping insertions at compile time for OCaml
 
@@ -56,6 +63,8 @@ This internship could consist in:
 - study the implicits by G. Henry and P. Chambart
 - implement, experiment and report.
 
+-----
+
 ## OCamlClean for the ocamlopt compiler
 
 ### Supervisor(s)
@@ -65,4 +74,3 @@ Philippe Wang
 OCamlClean is a tool developed by Benoît Vaugon. It takes an OCaml bytecode binary and transform it to another bytecode binary which has the same operational semantics and the same format, but in which all unnecessary computations have been hopefully removed. (The result of OCamlClean can be given to OCamlClean, in which case the output is then the same as the input.)
 
 This project is about implementing a version of OCamlClean for the ocamlopt compiler.
-
