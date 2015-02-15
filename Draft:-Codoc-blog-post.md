@@ -16,7 +16,7 @@ We haven't yet achieved all of these at all levels of our tool stack but are get
 There are five stages in generating documentation from OCaml source
 code. Here we describe how each is handled in the *past* (using
 OCamldoc), the *present* (using our current prototype), and the *future*
-(using the final version of the tools we are developing.
+(using the final version of the tools we are developing).
 
 ### Associating comments with definitions
 
@@ -26,11 +26,11 @@ an `.ml` or `.mli` file with the definitions that they correspond to.
 #### Past
 
 Associating comments with definitions is handled by the OCamldoc
-tool. OCamldoc does this in two steps. First it parses the file using
-the regular OCaml parser or camlp4, just as in normal compilation. Using
-the syntax tree from the first step it then re-parses the file looking for
-comments. This second parse is guided by the location information in the
-syntax tree, for example if there is a definition which ends on line
+tool, which does this in two steps. First it parses the file using
+the regular OCaml parser or [camlp4](https://github.com/ocaml/camlp4), just as in
+normal compilation. It uses the syntax tree from the first step and then re-parses
+the file looking for comments. This second parse is guided by the location information in the
+syntax tree; for example if there is a definition which ends on line
 5 then OCamldoc will look for comments to attach to that definition
 starting at line 6.
 
@@ -40,7 +40,7 @@ using a single parser. In particular, it would be difficult to do so in
 a way that doesn't cause a lot of problems for camlp4 extensions. This
 is why OCamldoc does the process in two steps.
 
-A disadvantage of this two step approach is that it assumes that the
+A disadvantage of this two-step approach is that it assumes that the
 input to any preprocessor is something which could reasonably be read by
 the compiler/tool creating documentation, which may not always be the
 case.
@@ -203,7 +203,7 @@ current prototype.
 
 ### Producing output
 
-Finally, you are ready to produce some output.
+Finally, you are ready to produce some output from the tools.
 
 #### Past
 
@@ -213,7 +213,9 @@ which allow users to add support for additional formats.
 
 #### Present
 
-[Insert some stuff from David about OCamlary's status]
+Codoc only supports HTML and XML output at present, although extra output formats such as JSON should be very easy to add once the interfaces settle down.  Codoc defines a documentation index XML format for tracking package hierarchies, documentation issues, and hierarchically localized configuration.
+
+codoc also defines a scriptable command-line interface. The latest instructions on how to use the CLI can be found in the [README](https://github.com/dsheets/codoc).  We provide an OPAM remote with all the working versions of the new libraries and compiler patches required to drive the new documentation engine.
 
 #### Future
 
