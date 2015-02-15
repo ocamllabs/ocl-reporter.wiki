@@ -64,9 +64,9 @@ however that seems to be overly restrictive. So the approach we hope to
 take is to keep quite close to what OCamldoc currently supports, but
 disallow some of the more ambiguous cases. For example,
 
-   val x : int
-   (** Is this for x or y? *)
-   val y : float
+    val x : int
+    (** Is this for x or y? *)
+    val y : float
 
 may well not be supported in our final version. By avoiding the two-step
 approach, it should be safe to always turn on comment association rather
