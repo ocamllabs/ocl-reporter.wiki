@@ -1,4 +1,5 @@
-Last week, we published an alpha version of a new OCaml documentation generator, [codoc 0.2.0](https://github.com/dsheets/codoc). To try it out, simply follow the directions in the README on that page, or [browse some samples](http://dsheets.github.io/codoc) of the current, default output of the tool.
+Last week, we [published](http://lists.ocaml.org/pipermail/platform/2015-February/000539.html) an alpha version of a new OCaml documentation generator, [codoc 0.2.0](https://github.com/dsheets/codoc). To try it out, simply follow the directions in the README on that repository, or [browse some samples](http://dsheets.github.io/codoc) of the current, default output of the tool.
+Please do bear in mind codoc and its constituent libraries are still under heavy development and are *not* feature complete.
 
 codoc's aim is to provide a widely useful set of tools for generating OCaml documentation. In particular, we've striven to:
 
@@ -139,7 +140,7 @@ locations. For example,
 The path `Bar.t` and the reference `Foo` must be resolved so that the
 documentation can include links to the corresponding definitions.
 
-If you are generating documentation for all the packages in OPAM, there
+If you are generating documentation for a large collection of packages, there
 may be more than one module called `Foo`. So it is important to be able
 to work out which one of these `Foo`s the reference is referring to.
 
@@ -219,7 +220,7 @@ Codoc also defines a scriptable command-line interface giving users access to it
 
 #### Future
 
-Please keep in mind that [codoc](https://github.com/dsheets/codoc) and its constituent libraries [doc-ock-lib](https://github.com/lpw25/doc-ock-lib) and [doc-ock-xml](https://github.com/dsheets/doc-ock-xml) are still under heavy development and are not feature complete. Notably, there are some important outstanding issues:
+As previously mentioned, [codoc](https://github.com/dsheets/codoc) and its constituent libraries [doc-ock-lib](https://github.com/lpw25/doc-ock-lib) and [doc-ock-xml](https://github.com/dsheets/doc-ock-xml) are still under heavy development and are not yet feature complete. Notably, there are some important outstanding issues:
 
 1. Class and class type documentation has no generated HTML. ([issue codoc#9](https://github.com/dsheets/codoc/issues/9))
 2. CSS is subpar. ([issue codoc#27](https://github.com/dsheets/codoc/issues/22))
@@ -230,4 +231,5 @@ Please keep in mind that [codoc](https://github.com/dsheets/codoc) and its const
 7. -pack and cmt extraction are not supported ([issue doc-ock-lib#35](https://github.com/lpw25/doc-ock-lib/issues/35) and [issue doc-ock-lib#3](https://github.com/lpw25/doc-ock-lib/issues/3))
 8. Inclusion/substitution is not supported ([issue doc-ock-lib#2](https://github.com/lpw25/doc-ock-lib/issues/2))
 
-We are very happy to take suggestions, comments, complaints, bug reports, and patches at <https://github.com/dsheets/codoc/issues>.  We do hope that you'll let us know what you think and help us build a next generation documentation tool which will serve our community admirably.
+We are very happy to take bug reports and patches at <https://github.com/dsheets/codoc/issues>. For wider suggestions, comments, complaints and discussions, please join us on the [Platform mailing list](http://lists.ocaml.org/listinfo/platform).
+We do hope that you'll let us know what you think and help us build a next generation documentation tool which will serve our community admirably.
