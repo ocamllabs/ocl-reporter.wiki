@@ -215,7 +215,7 @@ which allow users to add support for additional formats.
 
 Codoc only supports HTML and XML output at present, although extra output formats such as JSON should be very easy to add once the interfaces settle down.  Codoc defines a documentation index XML format for tracking package hierarchies, documentation issues, and hierarchically localized configuration.
 
-Codoc also defines a scriptable command-line interface. The latest instructions on how to use the CLI can be found in the [README](https://github.com/dsheets/codoc).  We provide an OPAM remote with all the working versions of the new libraries and compiler patches required to drive the new documentation engine.
+Codoc also defines a scriptable command-line interface giving users access to its internal documentation phases: extraction, linking, and rendering. The latest instructions on how to use the CLI can be found in the [README](https://github.com/dsheets/codoc).  We provide an OPAM remote with all the working versions of the new libraries and compiler patches required to drive the new documentation engine.
 
 #### Future
 
