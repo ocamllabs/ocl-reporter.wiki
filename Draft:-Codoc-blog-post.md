@@ -1,6 +1,6 @@
 Last week, we published an alpha version of a new OCaml documentation generator, [codoc 0.2.0](https://github.com/dsheets/codoc). To try it out, simply follow the directions in the README on that page, or [browse some samples](http://dsheets.github.io/codoc) of the current, default output of the tool.
 
-codoc's aim is to provide a widely useful set of tools for generating OCaml documentation. In particular, we've strived to:
+codoc's aim is to provide a widely useful set of tools for generating OCaml documentation. In particular, we've striven to:
 
 1. Cover all of OCaml's language features
 2. Provide accurate name resolution and linking
@@ -106,22 +106,22 @@ treated uniformly.
 
 #### Past
 
-OCamldoc generates an intermediate from from a syntax tree, a typed
+OCamldoc generates an intermediate form from a syntax tree, a typed
 syntax tree, and the comments that it found and parsed in the earlier
 stages. The need for both an untyped and typed syntax tree is a
-historical artefact, that is not really necessary anymore.
+historical artefact that is no longer necessary.
 
 #### Present
 
 Our current prototype creates an intermediate form in the
-[doc-ock](github.com/lpw25/doc-ock-lib) library. This form can be
+[doc-ock](https://github.com/lpw25/doc-ock-lib) library. This form can be
 currently be created from `.cmti` files or `.cmi` files. `.cmi` files do
 not contain enough information for complete documentation, but you can
 use them to produce partial documentation if the `.cmti` files are not
 available to you.
 
 This intermediate form can be serialised to XML using
-[doc-ock-xml](github.com/lpw25/doc-ock-xml).
+[doc-ock-xml](https://github.com/lpw25/doc-ock-xml).
 
 #### Future
 
@@ -188,7 +188,7 @@ uses of OCaml's module system (e.g. it fails to resolve the path
 #### Present
 
 In our current prototype, path and reference resolution are performed by
-the [doc-ock](github.com/lpw25/doc-ock-lib) library. The implementation
+the [doc-ock](https://github.com/lpw25/doc-ock-lib) library. The implementation
 amounts to a reimplementation of OCaml's module system that tracks
 additional information required to produce accurate paths and references
 (it is also lazy to improve performance). The system uses the digests
@@ -215,19 +215,19 @@ which allow users to add support for additional formats.
 
 Codoc only supports HTML and XML output at present, although extra output formats such as JSON should be very easy to add once the interfaces settle down.  Codoc defines a documentation index XML format for tracking package hierarchies, documentation issues, and hierarchically localized configuration.
 
-codoc also defines a scriptable command-line interface. The latest instructions on how to use the CLI can be found in the [README](https://github.com/dsheets/codoc).  We provide an OPAM remote with all the working versions of the new libraries and compiler patches required to drive the new documentation engine.
+Codoc also defines a scriptable command-line interface. The latest instructions on how to use the CLI can be found in the [README](https://github.com/dsheets/codoc).  We provide an OPAM remote with all the working versions of the new libraries and compiler patches required to drive the new documentation engine.
 
 #### Future
 
 Please keep in mind that [codoc](https://github.com/dsheets/codoc) and its constituent libraries [doc-ock-lib](https://github.com/lpw25/doc-ock-lib) and [doc-ock-xml](https://github.com/dsheets/doc-ock-xml) are still under heavy development and are not feature complete. Notably, there are some important outstanding issues:
 
-1. Class and class type documentation has no generated HTML. ([issue #9](https://github.com/dsheets/codoc/issues/9))
-2. CSS is subpar. ([issue #27](https://github.com/dsheets/codoc/issues/22))
-3. codoc HTML does not understand `--package`. ([issue #42](https://github.com/dsheets/codoc/issues/42))
-4. opam doc is too invasive (temporary for demonstration purposes; tracked by ([issue #48](https://github.com/dsheets/codoc/issues/48))
-5. Documentation syntax errors are not reported in the correct phase or obviously enough. ([issue #58](https://github.com/dsheets/codoc/issues/58)
-6. Character sets are not handled correctly ([issue #43](https://github.com/lpw25/doc-ock-lib/issues/43))
-7. -pack and cmt extraction are not supported ([issue #35](https://github.com/lpw25/doc-ock-lib/issues/35) and [issue #3](https://github.com/lpw25/doc-ock-lib/issues/3))
-8. Inclusion/substitution is not supported ([issue #2](https://github.com/lpw25/doc-ock-lib/issues/2))
+1. Class and class type documentation has no generated HTML. ([issue codoc#9](https://github.com/dsheets/codoc/issues/9))
+2. CSS is subpar. ([issue codoc#27](https://github.com/dsheets/codoc/issues/22))
+3. codoc HTML does not understand `--package`. ([issue codoc#42](https://github.com/dsheets/codoc/issues/42))
+4. opam doc is too invasive (temporary for demonstration purposes; tracked by ([issue codoc#48](https://github.com/dsheets/codoc/issues/48))
+5. Documentation syntax errors are not reported in the correct phase or obviously enough. ([issue codoc#58](https://github.com/dsheets/codoc/issues/58)
+6. Character sets are not handled correctly ([issue doc-ock-lib#43](https://github.com/lpw25/doc-ock-lib/issues/43))
+7. -pack and cmt extraction are not supported ([issue doc-ock-lib#35](https://github.com/lpw25/doc-ock-lib/issues/35) and [issue doc-ock-lib#3](https://github.com/lpw25/doc-ock-lib/issues/3))
+8. Inclusion/substitution is not supported ([issue doc-ock-lib#2](https://github.com/lpw25/doc-ock-lib/issues/2))
 
 We are very happy to take suggestions, comments, complaints, bug reports, and patches at <https://github.com/dsheets/codoc/issues>.  We do hope that you'll let us know what you think and help us build a next generation documentation tool which will serve our community admirably.
