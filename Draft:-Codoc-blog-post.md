@@ -9,8 +9,7 @@ codoc's aim is to provide a widely useful set of tools for generating OCaml docu
 5. Provide a magic-free command-line interface to the tool itself
 6. Reduce external dependencies and default integration with other tools
 
-We haven't yet achieved all of these at all levels of our tool stack but are getting close. codoc 0.2.0 is usable today (if a little rough in some areas like default CSS).
-
+We haven't yet achieved all of these at all levels of our tool stack but are getting close. codoc 0.2.0 is usable today (if a little rough in some areas like default CSS).  This post outlines the architecture of the new system to make it easier to understand the design decisions that went into it.
 
 ## The five stages of documentation
 
@@ -225,8 +224,8 @@ Please keep in mind that [codoc](https://github.com/dsheets/codoc) and its const
 3. codoc HTML does not understand `--package`. ([issue #42](https://github.com/dsheets/codoc/issues/42))
 4. opam doc is too invasive (temporary for demonstration purposes; tracked by ([issue #48](https://github.com/dsheets/codoc/issues/48))
 5. Documentation syntax errors are not reported in the correct phase or obviously enough. ([issue #58](https://github.com/dsheets/codoc/issues/58)
-6. Character sets are not handled correctly <https://github.com/lpw25/doc-ock-lib/issues/43>
-7. -pack and cmt extraction are not supported <https://github.com/lpw25/doc-ock-lib/issues/35> and <https://github.com/lpw25/doc-ock-lib/issues/3>
-8. Inclusion/substitution is not supported <https://github.com/lpw25/doc-ock-lib/issues/2>
+6. Character sets are not handled correctly ([issue #43](https://github.com/lpw25/doc-ock-lib/issues/43))
+7. -pack and cmt extraction are not supported ([issue #35](https://github.com/lpw25/doc-ock-lib/issues/35) and [issue #3](https://github.com/lpw25/doc-ock-lib/issues/3))
+8. Inclusion/substitution is not supported ([issue #2](https://github.com/lpw25/doc-ock-lib/issues/2))
 
-The developers are very happy to take suggestions, comments, complaints, bug reports, and patches at <https://github.com/dsheets/codoc/issues>. We do hope that you'll let us know what you think and help us build a next generation documentation tool which will serve our community admirably.
+We are very happy to take suggestions, comments, complaints, bug reports, and patches at <https://github.com/dsheets/codoc/issues>.  We do hope that you'll let us know what you think and help us build a next generation documentation tool which will serve our community admirably.
