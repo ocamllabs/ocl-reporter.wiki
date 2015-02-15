@@ -69,7 +69,10 @@ disallow some of the more ambiguous cases. For example,
     (** Is this for x or y? *)
     val y : float
 
-may well not be supported in our final version. By avoiding the two-step
+may well not be supported in our final version.
+We will take care to understand the impact of such design decisions and we
+hope to arrive at a robust solution for the future.
+By avoiding the two-step
 approach, it should be safe to always turn on comment association rather
 than requiring a `-doc` command-line flag.
 
