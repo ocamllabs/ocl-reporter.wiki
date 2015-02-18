@@ -49,12 +49,14 @@ case.
 #### Present
 
 Our current prototype associates comments with definitions within the
-compiler itself. This is done whenever the `-doc` command-line flag is
-given. It uses (a rewritten version of) the same two-step algorithm
-currently used by OCamldoc. The comments are then attached to the
-appropriate node in the syntax tree as an attribute. These attributes are
-passed through the type-checker and appear in `.cmt`/`.cmti` files,
-where they can be read by other tools.
+compiler itself. This relies on a patch to the OCaml compiler ([pull
+request #51 on GitHub](https://github.com/ocaml/ocaml/pull/51)).
+Comment association is activated by the `-doc` command-line flag. It
+uses (a rewritten version of) the same two-step algorithm currently
+used by OCamldoc. The comments are then attached to the appropriate node
+in the syntax tree as an attribute. These attributes are passed through
+the type-checker and appear in `.cmt`/`.cmti` files, where they can be
+read by other tools.
 
 #### Future
 
