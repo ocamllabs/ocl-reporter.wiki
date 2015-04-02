@@ -4,10 +4,11 @@ since the last update at the [end of 2013](http://www.cl.cam.ac.uk/projects/ocam
 
 The theme of our group was not to be pure research, but rather a hybrid group that takes on
 some of the load of day-to-day OCaml maintenance from [INRIA](http://caml.inria.fr/),
-as well as help grow the wider community. To this end, all of our projects have been highly
-collaborative, often involving colleagues from [OCamlPro](http://ocamlpro.com),
-[INRIA](http://caml.inria.fr/), [Jane Street](http://janestreet.com),
-[Lexifi](http://lexifi.com) and [Citrix](http://citrix.com).
+as well as help grow the wider community and meet our own research agendas around
+topics such as [unikernels](https://queue.acm.org/detail.cfm?id=2566628).
+To this end, all of our projects have been highly collaborative, often involving colleagues
+from [OCamlPro](http://ocamlpro.com), [INRIA](http://caml.inria.fr/),
+[Jane Street](http://janestreet.com), [Lexifi](http://lexifi.com) and [Citrix](http://citrix.com).
 
 This post covers our progress in [tooling](#Tooling),
 the compiler and language, community efforts, research projects and concludes with our priorities for 2015.
