@@ -707,8 +707,6 @@ A couple of visitors joined us from sunny [Morocco](http://github.com/mirleft), 
 We also had the pleasure of visits from several of our usually remote collaborators. [Christophe Troestler](https://github.com/Chris00), [Yaron Minsky](http://ocaml.janestreet.com), [Jeremie Diminio](http://github.com/diml) and [Andy Ray](https://github.com/andrewray) all visited for the annual OCaml Labs [review meeting](https://gist.github.com/avsm/18450004ae19c2facf7a) in Christ's College.
 There were also many academic talks from foreign visitors in our [SRG seminar series](http://talks.cam.ac.uk/show/archive/8316), ranging from [Uday Khedkar](http://www.cse.iitb.ac.in/~uday/) from IIT to [Oleg Kiselyov](http://okmij.org/ftp/) deliver multiple talks on staging and optimisation (as well as making a celebrity appearance at the compiler hacking session, and [Yaron Minsky](http://ocaml.janestreet.com) delivering an Emacs-driven departmental seminar on his experiences with [Incremental](http://talks.cam.ac.uk/talk/index/51144) computation.
 
-TODO Louis visit in Nice?
-
 ## Research Efforts
 
 The OCaml Labs are of course based in the Cambridge Computer Laboratory, where 
