@@ -10,9 +10,7 @@ To this end, all of our projects have been highly collaborative, often involving
 from [OCamlPro](http://ocamlpro.com), [INRIA](http://caml.inria.fr/),
 [Jane Street](http://janestreet.com), [Lexifi](http://lexifi.com) and [Citrix](http://citrix.com).
 
-This post covers our progress in [tooling](#Tooling),
-the compiler and language, community efforts, research projects and concludes with our priorities for 2015.
-TODO: Table of contents.
+This post covers our progress in tooling, the compiler and language, community efforts, research projects and concludes with our priorities for 2015.
 
 ## Tooling
 
