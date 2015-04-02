@@ -776,10 +776,10 @@ for the remainder of the year.
   and Louis Gesbert and Thomas Gazagnaire have settled on the 
   [OPAM 1.3 roadmap](https://github.com/ocaml/opam/wiki/1.3-Roadmap) ([summary](http://lists.ocaml.org/pipermail/opam-devel/2015-February/000940.html)).
 
-* **Multicore**: Leo White recently departed after many productive years in
-  Cambridge to head into a career in industry (but still remains very much involved with
-  OCaml development!). [KC Sivaramakrishnan](kcsrk.info) has joined the core OCaml Labs
-  fulltime to drive the multicore work into a publically testable form.
+* **Multicore**:  [KC Sivaramakrishnan](kcsrk.info) has joined the core OCaml Labs
+  fulltime to drive the multicore work into a publically testable form. Leo White recently 
+  departed after many productive years in Cambridge to head into a career in industry 
+  (but still remains very much involved with OCaml development!).
 
 * **Language Evolution**: Jeremy Yallop continues to drive our efforts on staged programming,
   modular implicits, and a macro system for OCaml, all of which are key features that
