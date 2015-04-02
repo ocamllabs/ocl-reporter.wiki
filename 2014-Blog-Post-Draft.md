@@ -90,8 +90,7 @@ modular tools (so that you can pick and choose which ones are necessary
 for your particular use of OCaml).  There are more details available
 from the OCaml Workshop presentation at ICFP 2014 ([abstract](https://ocaml.org/meetings/ocaml/2014/ocaml2014_7.pdf),
 [slides](https://ocaml.org/meetings/ocaml/2014/ocl-platform-2014-slides.pdf),
-[video](https://www.youtube.com/watch?v=jxhtpQ5nJHg&list=UUP9g4dLR7xt6KzCYntNqYcw)),
-and now we'll explain some of the broad sweeps of work.
+[video](https://www.youtube.com/watch?v=jxhtpQ5nJHg&list=UUP9g4dLR7xt6KzCYntNqYcw)).
 
 #### Onboarding New Users
 
@@ -691,7 +690,7 @@ language is taught, and this was Yan Shvartzshnaider's [first contribution](http
 Finally, a really important part of any community is hanging out with each other to chat over ideas in a friendly environment.
 As usual, we had a very steady stream of visitors and interns throughout 2014 to facilitate this.
 
-Frederic Bour, Benjamin Farinier and Matthieu Journault joined us as summer interns from their respective universities in France as part of their Masters programs.  Frederic worked on modular implicits and [gave a great talk](https://www.irill.org/videos/oups-december-2014/Modular_implicits) at the OCaml Users group.  Benjamin and Matthieu worked on Irmin data structures and complexity (and [merge-queues](https://github.com/mirage/merge-queues) and [merge-ropes](https://github.com/mirage/merge-ropes)), and Benjamin had his paper on "[Mergeable Persistent Data Structures](http://anil.recoil.org/papers/2015-jfla-irmin.pdf)" accepted to [JFLA 2015](http://jfla.inria.fr/2015/), while Matthieu's work on Irmin algorithmic complexity is being integrated into a larger conference submission at the moment.
+Frederic Bour, Benjamin Farinier and Matthieu Journault joined us as summer interns from their respective universities in France as part of their Masters programs.  Frederic worked on modular implicits and [gave a great talk](https://www.irill.org/videos/oups-december-2014/Modular_implicits) at the OCaml Users group.  Benjamin and Matthieu worked on Irmin data structures and complexity (and [merge-queues](https://github.com/mirage/merge-queues) and [merge-ropes](https://github.com/mirage/merge-ropes)), and Benjamin had his paper on "[Mergeable Persistent Data Structures](http://anil.recoil.org/papers/2015-jfla-irmin.pdf)" accepted to [JFLA 2015](http://jfla.inria.fr/2015/), while Matthieu's work on efficient algorithms for merging Irmin trees is being integrated into the upstream source code.
 
 Daniel Buenzli repeated his visit from 2013 and spent a productive summer with us, commenting on almost every project we're working on.  In his own words (edited for brevity):
 
@@ -771,10 +770,10 @@ As spring breaks and the weather (almost) becomes bearable again, we're setting 
 for the remainder of the year. 
 
 * **Tooling Cohesion**: The entire core team is focussed on fusing together
-  the individual tools that we've created into a cohesive OCaml Platform release that
-  covers documentation, testing and build.
+  the individual tools that have been created last year into a cohesive OCaml Platform release that
+  covers the lifecycle of documentation, testing and build.
   This is being managed by Amir Chaudhry.  OPAM remains at the heart of this strategy,
-  and Thomas Gazagnaire (with Louis Gesbert) have settled on the 
+  and Louis Gesbert and Thomas Gazagnaire have settled on the 
   [OPAM 1.3 roadmap](https://github.com/ocaml/opam/wiki/1.3-Roadmap) ([summary](http://lists.ocaml.org/pipermail/opam-devel/2015-February/000940.html)).
 
 * **Multicore**: Leo White recently departed after many productive years in
