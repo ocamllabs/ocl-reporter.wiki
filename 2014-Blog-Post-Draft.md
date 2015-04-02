@@ -740,8 +740,7 @@ the work in detail.
   It also drove the development of the [ARMv7 port](http://openmirage.org/blog/introducing-xen-minios-arm),
   an architecture for which OCaml has an excellent native code generator, as well
   as more experimental forays into [BitCoin incentive schemes](http://arxiv.org/abs/1412.4638)
-  for distributed systems.  The work into personal privacy led to a [Databox](http://arxiv.org/abs/1501.04737)
-  paper outlining the architecture, and this was covered in the [Guardian](http://www.theguardian.com/technology/2015/feb/01/control-personal-data-databox-end-user-agreement) newspaper.
+  for distributed systems.  
 
 * The [Irmin](http://irmin.io) Git-like branchable store created by Thomas Gazagnaire matured,
   with Dave Scott [prototyping](https://www.youtube.com/watch?v=DSzvFwIVm5s) a complex
@@ -757,6 +756,10 @@ the work in detail.
   by Jeremy Yallop and Leo White was published in [FLOPS 2014](http://www.lpw25.net/flops2014.pdf),
   forming a basis for building more complex use-cases that need the flexibility of higher
   kinded types without requiring functorising code.
+
+* Our long standing research into [personal online privacy](http://nymote.org) 
+  led to our next system target that uses unikernels: the [Databox](http://arxiv.org/abs/1501.04737) paper
+  outlines the architecture, and was covered in the [Guardian](http://www.theguardian.com/technology/2015/feb/01/control-personal-data-databox-end-user-agreement) newspaper.  Jon Crowcroft led the establishment of the Cambridge wing of the [Microsoft Cloud Computing Research Center](http://www.mccrc.eu/about-us) to consider the legal aspect of things, and so we have made forays outside of technology into considering the implications of [region-specific clouds](http://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-863.pdf) as well.
 
 Some of the most exciting work done in the group as part of the [REMS](http://rems.io) 
 and [NaaS](http://www.naas-project.org/) projects came towards the end of 2014 and start of 2015, with
