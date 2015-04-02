@@ -11,7 +11,7 @@ collaborative, often involving colleagues from [OCamlPro](http://ocamlpro.com),
 [Lexifi](http://lexifi.com) and [Citrix](http://citrix.com).
 
 This post covers our progress in [tooling](#Tooling),
-the compiler and language], community efforts, research projects and concludes with our priorities for 2015.
+the compiler and language, community efforts, research projects and concludes with our priorities for 2015.
 TODO: Table of contents.
 
 ## Tooling
@@ -37,7 +37,7 @@ contains the package descriptions has grown tremendously in 2014, with over
 The front line of incoming testing has been continuous integration by the wonderful
 [Travis CI](http://travis-ci.org/ocaml/opam-repository), who also
 granted us access to their experimental [MacOS X](http://docs.travis-ci.com/user/osx-ci-environment/) 
-build pool.  The OPAM package team also to expanded to give Jeremy Yallop, 
+build pool.  The OPAM package team also to expanded to give David Sheets, Jeremy Yallop, 
 Peter Zotov and Damien Doligez commit rights, and they have all been busily triaging new packages
 as they come in.
 
@@ -68,8 +68,7 @@ We used feedback from the users to smooth away many of the rough edges, with:
 These changes were all incorporated into the [OPAM 1.2](http://opam.ocaml.org/blog/opam-1-2-0-release/),
 along with backwards compatibility shims to keep the old 1.1 metadata format working until
 the migration is complete.  The 1.2.x series has been a solid and usable
-development manager, and last week's release of [OPAM 1.2.1](http://opam.ocaml.org/blog/opam-1-2-1-release/)
-has further polished the core scripting engine.
+development manager, and last week's release of [OPAM 1.2.1](http://opam.ocaml.org/blog/opam-1-2-1-release/) has further polished the core scripting engine.
 
 #### Platform Blog
  
@@ -81,8 +80,9 @@ us a central place for new and tips, and we've had posts about
 [XenServer](http://opam.ocaml.org/blog/opam-in-xenserver/) developments, 
 the [Merlin IDE tool](http://opam.ocaml.org/blog/turn-your-editor-into-an-ocaml-ide/)
 and the modern [UTop](http://opam.ocaml.org/blog/about-utop/) interactive REPL.
-Please feel free to contribute your own posts via a pull request on the
-[blog source repository](https://github.com/ocaml/platform-blog)!
+If you are using OPAM in an interesting or production capacity, please do
+[get in touch](https://github.com/ocaml/platform-blog/issues) so that we can work
+with you to write about it for the wider community.
 
 The goal of the blog is also to start bringing together the various
 components that form the OCaml Platform.  These are designed to be
@@ -132,7 +132,8 @@ can improve.  A particularly good example of such an initiative was started by
 Jordan Walke, who prototyped [CommonML](https://github.com/jordwalke/CommonML) with
 a NodeJS-style development workflow, and 
 [wrote up](http://lists.ocaml.org/pipermail/opam-devel/2015-February/000975.html) his 
-design document for the mailing list.
+design document for the mailing list. (Your questions or ideas do not need to be as
+well developed as Jordan's prototype!)
 
 ### Testing Packages
 
@@ -163,7 +164,6 @@ We expanded the OPAM repository testing in several ways to get around this:
   Expect to see more around this soon; it has the awesome feature of letting any developer clone
   the build logs for their project locally, to make triage of foreign operating systems as simple 
   as possible.
-
 
 #### Language Evolution
 
@@ -223,7 +223,9 @@ we mentioned the "module wall" for documentation and this attempts to fix it.
 To try it out, simply follow the directions in the README on that repository,
 or [browse some samples](http://dsheets.github.io/codoc) of the current,
 default output of the tool. Please do bear in mind codoc and its constituent
-libraries are still under heavy development and are *not* feature complete.
+libraries are still under heavy development and are *not* feature complete, but
+we're gathering [feedback](https://github.com/dsheets/codoc/issues) from early
+adopters.
 
 `codoc`'s aim is to provide a widely useful set of tools for generating OCaml
 documentation. In particular, we are striving to:
@@ -249,7 +251,7 @@ As the amount of infrastructure built around the [ocaml.org](http://ocaml.org) d
 Amir Chaudhry took a good look at how other language communities organise themself, 
 and began putting together a succinct 
 [governance framework](http://amirchaudhry.com/towards-governance-framework-for-ocamlorg/) 
-to capture how our community fits together, and how to quickly resolve any conflicts 
+to capture how the community around `ocaml.org` operates, and how to quickly resolve any conflicts 
 that may arise in the future.  He took care to ensure it had a well-defined scope, is 
 simple and self-contained, and (crucially) documents the current reality.  The result 
 of this work is circulating privately through all the existing volunteers for a first 
@@ -587,10 +589,9 @@ They decided that a good practical target was the popular [2048](http://gabriele
 has wasted many programmer hours here at OCaml Labs.  They [hacked on it](https://github.com/ocamllabs/2048-tutorial) over the summertime, assisted by our visitor Daniel Buenzli who also released useful libraries such as
 [Vg](http://erratique.ch/software/vg), [React](http://erratique.ch/software/react), [Useri](http://erratique.ch/software/useri), and [Gg](http://erratique.ch/software/gg).
 
-The end result is satisfyingly [playable online](http://ocamllabs.github.io/2048-tutorial/), with the source code
-available at [ocamllabs/2048-tutorial](https://github.com/ocamllabs/2048-tutorial).
+The end result is satisfyingly [playable online](http://ocamllabs.github.io/2048-tutorial/), with the source code available at [ocamllabs/2048-tutorial](https://github.com/ocamllabs/2048-tutorial).
 
-Thomas Gazagnaire got invited to Bangalore for [Functional Conf](http://functionalconf.com/) later in the year.  He extended the [interactive tutorial notebook](http://gazagnaire.org/fuconf14/) and also ran an OCaml tutorial to a packed room.  We were very happy to support the first functional programming conference in India, and hope to see many more such events spring up!
+Thomas Gazagnaire got invited to Bangalore for [Functional Conf](http://functionalconf.com/) later in the year, and hee extended the [interactive tutorial notebook](http://gazagnaire.org/fuconf14/) and also ran an OCaml tutorial to a packed room.  We were very happy to support the first functional programming conference in India, and hope to see many more such events spring up!  Amir Chaudhry then went to Belgium to [FOSDEM 2015](https://fosdem.org/2015/) where he showed off [the 2048 game running as an ARM unikernel](http://amirchaudhry.com/unikernel-arm-demo-fosdem/) to a crowd of attendees at the Xen booth.
 
 ### Graduate Teaching
 
