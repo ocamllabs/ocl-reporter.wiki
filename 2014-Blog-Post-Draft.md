@@ -58,7 +58,8 @@ We used feedback from the users to smooth away many of the rough edges, with:
   dependent packages automatically, and quickly publish results to GitHub.
 - binary distributions for common OS distributions via their 
   [native packaging](https://github.com/ocaml/opam/wiki/Distributions), as well 
-  as [0install](http://opam.ocaml.org/blog/0install-intro/).
+  as [0install](http://opam.ocaml.org/blog/0install-intro/) and 
+  [Vagrant boxes](https://github.com/mirage/mirage-vagrant-vms).
 - a unified way of cloning the source of any package via `opam source`.  This
   handles any supported OPAM archive, including Git, Mercurial or Darcs remotes. 
 - a richer package metadata, including source code, development archives and
@@ -105,16 +106,17 @@ and supported several initiatives in collaboration with
 [Louis Gesbert](https://github.com/AltGr) at OCamlPro, as usual with OPAM development).
 
 The easiest way to make things "just work" are via regular binary builds of the
-latest releases of OCaml and OPAM on Debian, Ubuntu, CentOS and Fedora.
-I maintain [Ubuntu PPAs](http://launchpad.net/~avsm)
-and the [OpenSUSE Build Service](https://build.opensuse.org/package/show/home:ocaml/opam)
-repositories.  Our industrial collaborators from Citrix, [Jon Ludlam](http://jon.recoil.org) 
+latest releases of OCaml and OPAM on Debian, Ubuntu, CentOS and Fedora, via
+[Ubuntu PPAs](http://launchpad.net/~avsm) 
+and the [OpenSUSE Build Service](https://build.opensuse.org/package/show/home:ocaml/opam) repositories.
+Our industrial collaborators from Citrix, [Jon Ludlam](http://jon.recoil.org) 
 and [Dave Scott](http://dave.recoil.org) began an 
 [upstreaming initiative](http://lists.ocaml.org/pipermail/opam-devel/2015-January/000910.html) to Fedora
 and sponsored the creation of a [CentOS SIG](http://lists.centos.org/pipermail/centos-devel/2014-November/012375.html)
 to ensure that binary packages remain up-to-date.  We also contribute to the hardworking packagers
 on MacOS X, Debian, FreeBSD, NetBSD and OpenBSD where possible as well to ensure that
-binary builds are well rounded out.
+binary builds are well rounded out.  Richard Mortier also assembled [Vagrant boxes](https://github.com/mirage/mirage-vagrant-vms)
+that contain OCaml, for use with VirtualBox.
 
 Within OPAM itself, we applied polish to the handling of [external dependencies](https://github.com/ocaml/opam-depext)
 to automate checking that the system libraries required by OPAM are present.  Two emerging tools that should
