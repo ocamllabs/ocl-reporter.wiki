@@ -1,7 +1,6 @@
 The OCaml Labs initiative within the [Cambridge Computer Laboratory](http://www.cl.cam.ac.uk)
 is now just over two years old, and it is time for an update about our  activities
-since the last update at the 
-[end of 2013](http://www.cl.cam.ac.uk/projects/ocamllabs/news/index.html#Dec 2013) and [2012](http://anil.recoil.org/2012/10/19/announcing-ocaml-labs.html).
+since the last update at the [end of 2013](http://www.cl.cam.ac.uk/projects/ocamllabs/news/index.html#Dec 2013) and [2012](http://anil.recoil.org/2012/10/19/announcing-ocaml-labs.html).
 
 The theme of our group was not to be pure research, but rather a hybrid group that takes on
 some of the load of day-to-day OCaml maintenance from [INRIA](http://caml.inria.fr/),
@@ -651,7 +650,7 @@ in the summer!
 [Heidi Howard](http://hh360.user.srcf.net/blog/) liveblogged her experiences at the [PLMW](http://www.syslog.cl.cam.ac.uk/2015/01/14/programming-languages-mentoring-workshop-plmw/) workshop in Mumbai.
 Meanwhile, [David Sheets](https://github.com/dsheets) got to travel to the slightly less exotic London to [liveblog OSIO](http://www.syslog.cl.cam.ac.uk/2014/11/25/new-directions-in-operating-systems/), and Leonhard Markert covered [ICFP 2014](http://www.syslog.cl.cam.ac.uk/2014/09/05/ocaml-2014/) as a student volunteer.
 
-### Blogging
+### Blogging and Online Activities
 
 Our [blog roll](http://www.cl.cam.ac.uk/projects/ocamllabs/blogs/) maintains the ongoing stream of
 activity from the OCaml Labs crew, but there were some particular highlights throughout 2014.
@@ -676,6 +675,14 @@ It wasn't all just blogging though, and Jeremy Yallop and Leo White in particula
 epic OCaml [bug threads](http://caml.inria.fr/mantis/view.php?id=5528) about new features, and
 [explanations](https://sympa.inria.fr/sympa/arc/caml-list/2015-02/msg00150.html) about OCaml semantics
 on the mailing list.
+
+Amir Chaudhry also continued to curate and develop the content on the [ocaml.org](http://ocaml.org)
+website with our external collaborators [Ashish Agarwal](), [Christophe Troestler]() and [Phillippe Wang]().
+Notably, it is now the recommended site for OCaml (with the [INRIA site](http://caml.inria.fr)
+being infrequently updated), and also hosts the [ACM OCaml Workshop](https://ocaml.org/meetings/)
+pages.  One addition that highlighted the userbase of OCaml in the teaching community came from
+building a [map of all of the universities](https://ocaml.org/learn/teaching-ocaml.html) where the
+language is taught, and this was Yan Shvartzshnaider's [first contribution](http://yansnotes.blogspot.co.uk/2014/11/good-news-everyone-ocamlorg-teaching.html) to the site.
 
 ### Visitors and Interns
 
