@@ -595,7 +595,7 @@ Thomas Gazagnaire got invited to Bangalore for [Functional Conf](http://function
 
 ### Graduate Teaching
 
-Jeremy White and Leo White (with assistance from Alan Mycroft and myself) also led the design of
+Jeremy Yallop and Leo White (with assistance from Alan Mycroft and myself) also led the design of
 a new graduate course on [Advanced Functional Programming](http://www.cl.cam.ac.uk/teaching/1415/L28/)
 at the Computer Laboratory.  This ran in the [Lent Term](http://en.wikipedia.org/wiki/Lent_term) and
 was over-subscribed by three times the number who pre-registered (due to a number of PhD students
